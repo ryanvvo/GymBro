@@ -1,0 +1,9 @@
+Journal
+- images
+- log mechanic
+- save mechanic
+
+Settings
+- ???
+
+Statistics
